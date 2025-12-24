@@ -1,0 +1,25 @@
+package = "dummy_lux_lib"
+version = "0.1.0"
+lua = ">=5.1"
+
+[description]
+summary = ""
+maintainer = "rodamaral"
+labels = [ "" ]
+
+[source]
+url = "https://github.com/rodamaral/$(PACKAGE)/archive/refs/tags/v$(VERSION).zip"
+dev = "git+https://github.com/rodamaral/$(PACKAGE).git"
+
+[dependencies]
+# Add your dependencies here
+# `busted = ">=2.0"`
+
+[run]
+args = [ "src/main.lua" ]
+
+[build]
+type = "builtin"
+
+[build.modules]
+"dummy_lux_lib" = "src/main.lua"
